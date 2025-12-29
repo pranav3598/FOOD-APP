@@ -1,0 +1,39 @@
+
+[
+  {
+    "name": "Cheeseburger",
+    "description": "A classic cheeseburger with a juicy beef patty, melted cheddar cheese, lettuce, tomato, and our special sauce.",
+    "price": 9.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?cheeseburger"
+  },
+  {
+    "name": "Margherita Pizza",
+    "description": "A traditional Margherita pizza with a thin crust, fresh mozzarella, and a rich tomato sauce.",
+    "price": 12.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?pizza"
+  },
+  {
+    "name": "Caesar Salad",
+    "description": "A crisp Caesar salad with romaine lettuce, parmesan cheese, croutons, and a creamy Caesar dressing.",
+    "price": 7.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?salad"
+  },
+  {
+    "name": "Chocolate Cake",
+    "description": "A decadent chocolate cake with a rich fudge frosting and a molten chocolate center.",
+    "price": 6.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?cake"
+  },
+  {
+    "name": "Iced Coffee",
+    "description": "A refreshing iced coffee made with freshly brewed espresso and your choice of milk.",
+    "price": 3.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?coffee"
+  },
+  {
+    "name": "Chicken Wings",
+    "description": "A basket of crispy chicken wings tossed in your choice of our signature sauces.",
+    "price": 10.99,
+    "imageUrl": "https://source.unsplash.com/random/800x600?chicken-wings"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "135817251814",
+    "project_id": "vcafeeats",
+    "storage_bucket": "vcafeeats.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135817251814:android:3d69d70ae252fc0975e427",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0U55V7Hw2O1mQAJNdUWUxiL7PThtDafU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135817251814:android:097f92fe76314b7075e427",
+        "android_client_info": {
+          "package_name": "com.vcafe.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0U55V7Hw2O1mQAJNdUWUxiL7PThtDafU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
